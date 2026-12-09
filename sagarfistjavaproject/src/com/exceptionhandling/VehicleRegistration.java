@@ -14,11 +14,11 @@ public class VehicleRegistration {
 		System.out.println("Enter your age :");
 		customerAge = sc.nextInt();
 		sc.nextLine();
-		if (customerAge > 18) {
+		if (customerAge >=18) {
 			System.out.println("Enter LicenseNumber :");
 			licenseNumber = sc.nextLine();
 			int len = licenseNumber.length();
-			if (len >= 8) {
+			if (len == 8) {
 				System.out.println("is your drive test qualified :");
 				isDriveTestQualified = sc.nextBoolean();
 				if (isDriveTestQualified == true) {
