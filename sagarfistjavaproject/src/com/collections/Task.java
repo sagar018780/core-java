@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
 
-public class LabTask {
+public class Task {
 
 	public static void main(String[] args) {
 		Collection<Integer> c1 = new ArrayList<>();
