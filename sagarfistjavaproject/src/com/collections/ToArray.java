@@ -1,4 +1,4 @@
-7package com.collections;
+package com.collections;
 
 import java.util.ArrayList;
 import java.util.Collection;
