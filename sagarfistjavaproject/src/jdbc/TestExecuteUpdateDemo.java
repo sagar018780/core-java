@@ -9,15 +9,15 @@ public class TestExecuteUpdateDemo {
 
 	public static void main(String[] args) throws ClassNotFoundException, SQLException {
 //		try {
-///		Step 1: Load the Driver Class
+		/// Step 1: Load the Driver Class
 //		 Unhandled exception type ClassNotFoundException
 		Class.forName("com.mysql.cj.jdbc.Driver");
 
-///		Step2 : Connection
+		/// Step2 : Connection
 //			Unhandled exception type SQLException
 		Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/company_db", "root", "7075");
 
-///		Step3:Create Statement Object
+		/// Step3:Create Statement Object
 
 //			Unhandled exception type SQLException
 		Statement st = con.createStatement();
@@ -27,11 +27,11 @@ public class TestExecuteUpdateDemo {
 		} else {
 			System.out.println("something went wrong");
 		}
-		
+
 //		st.executeLargeUpdate("create table customer(cid int primary key,cname varchar (40));");
 //		     System.out.println("customer table created");
 
-		///			Step 4: close
+		/// Step 4: close
 //			Unhandled exception type SQLException
 		st.close();
 //		} catch (Exception e) {
